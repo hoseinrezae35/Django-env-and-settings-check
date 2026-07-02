@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envcheck"
+version = "0.1.0"
+description = "بررسی سلامت تنظیمات پروژه‌های جنگو/پایتون قبل از دیپلوی"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "hosein.rezae811@gmail.com" }
+]
+dependencies = [
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+envcheck = "envcheck.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["envcheck*"]
