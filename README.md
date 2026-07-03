@@ -40,12 +40,6 @@ for r in results:
     print(r)
 ```
 
-## اضافه کردن یک چک جدید
-
-1. یک فایل جدید در `envcheck/checks/` بساز، مثلاً `allowed_hosts_check.py`
-2. یک کلاس بساز که از `BaseCheck` ارث‌بری می‌کند و متد `run(self, context)` را پیاده‌سازی کن
-3. کلاس را در `envcheck/checks/__init__.py` و در لیست `ALL_CHECKS` در `envcheck/core.py` اضافه کن
-
 ## چک‌های فعلی
 
 | چک | توضیح |
@@ -53,10 +47,3 @@ for r in results:
 | `DebugCheck` | بررسی می‌کند `DEBUG` روی `True` نمانده باشد |
 | `SecretKeyCheck` | بررسی طول و امن‌بودن `SECRET_KEY` |
 | `RequiredEnvVarsCheck` | بررسی وجود متغیرهای محیطی ضروری که خودت مشخص می‌کنی |
-
-## اجرای تست‌ها
-
-```bash
-pip install pytest
-pytest tests/
-```
